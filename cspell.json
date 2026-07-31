@@ -25,7 +25,19 @@
     "unstable",
     "upsell",
     "upsells",
-    "vercel"
+    "vercel",
+    "Beehiiv",
+    "beehiiv",
+    "SendGrid",
+    "PartnerStack",
+    "allowlisted",
+    "allowlists",
+    "linkKey",
+    "leadMagnet",
+    "idempotency",
+    "nosniff",
+    "gtag",
+    "dataLayer"
   ],
   "ignorePaths": [
     ".next/**",

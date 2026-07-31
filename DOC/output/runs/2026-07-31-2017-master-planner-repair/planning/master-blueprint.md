@@ -7,9 +7,9 @@ updated: 2026-07-31
 agent: AG-STR-MASTER-PLANNER-001
 compiler_workflow: WF-STR-MASTER-BLUEPRINT-COMPILER-001
 validation_standard: ST-STR-MASTER-PLANNING-VALIDATION-001
-status: approval_ready
-lock_status: NOT_LOCKED
-approved_by: pending
+status: locked
+lock_status: LOCKED
+approved_by: human: founder
 canonical_build_root: F:/PROJECTS/blog/web/
 planning_run: DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/
 ---
@@ -28,11 +28,11 @@ Source authority order:
 4. Specialist SSOTs + detailed delivery plans
 5. This compiler artifact
 
-Out of scope until lock:
+Locked for execution:
 
-- Product code in `web/`
-- Production deploy
-- Paid tool purchases / secret creation by agents
+- Product code in `web/` is now authorized
+- Production deploy still requires separate human approval
+- Paid tool purchases / secret creation remain human-owned
 
 Lock rules:
 
@@ -264,8 +264,8 @@ Delivery handoff allowed after founder lock: yes (planning gate). Implementation
 
 ## 17. Approval Statement
 
-This Master Blueprint is **approval_ready**.
+This Master Blueprint is **locked**.
 
-It is **not** execution-ready until the founder explicitly locks it (`lock_status=LOCKED`).
+Founder approved on 2026-07-31 (`approved_by: human: founder`). `@master-executor` is authorized to coordinate build in `F:/PROJECTS/blog/web/`.
 
-After lock, start `@master-executor` to coordinate build in `F:/PROJECTS/blog/web/`.
+Lock does not authorize production deploy, inventing secrets, or monetized publish before affiliate terms review.
