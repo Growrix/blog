@@ -9,7 +9,7 @@ execution_mode: unattended_chain
 master_blueprint: locked
 approved_by: human: founder
 canonical_build_root: web/
-status: in_progress
+status: e6_complete_awaiting_human_deploy
 ---
 
 # Execution Plan — AI Content and Affiliate Platform
@@ -26,13 +26,13 @@ status: in_progress
 
 | Phase | Name | Owner | Status | Gate |
 |-------|------|-------|--------|------|
-| E0 | Engineering program brief | `@engineering-cto` | in_progress | Brief on disk |
-| E1 | Schemas / contracts / CMS model | `@api-contract-architect` + BE | not_started | Contracts + Sanity schemas + Supabase SQL |
-| E2 | Frontend / public surfaces | `@senior-frontend-specialist` | not_started | Templates + DS + a11y smoke |
-| E3 | Backend / CMS / newsletter / affiliate | `@senior-backend-devops-developer` | not_started | APIs + proxy protectedPrefixes + stubs |
-| E4 | SEO / analytics | `@seo-lead` + FE | not_started | Metadata + events hooks |
-| E5 | DevOps / env / CI / monitoring | `@devops-release-engineer` | not_started | env matrix + health/ci scripts |
-| E6 | Release package | `@master-executor` + enforcers | not_started | `npm run health:check` green; deploy deferred |
+| E0 | Engineering program brief | `@engineering-cto` | complete | Brief on disk |
+| E1 | Schemas / contracts / CMS model | `@api-contract-architect` + BE | complete | Contracts + Sanity schemas + Supabase SQL |
+| E2 | Frontend / public surfaces | `@senior-frontend-specialist` | complete | Templates + DS + a11y smoke |
+| E3 | Backend / CMS / newsletter / affiliate | `@senior-backend-devops-developer` | complete | APIs + proxy protectedPrefixes + stubs |
+| E4 | SEO / analytics | `@seo-lead` + FE | complete | Metadata + events hooks |
+| E5 | DevOps / env / CI / monitoring | `@devops-release-engineer` | complete | env matrix + health/ci scripts |
+| E6 | Release package | `@master-executor` + enforcers | complete | `npm run health:check` green; deploy deferred (`AWAITING_HUMAN_DEPLOY`) |
 
 ## Stack (locked — do not reopen)
 

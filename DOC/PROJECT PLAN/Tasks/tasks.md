@@ -1,7 +1,7 @@
 # Blog SaaS — Execution Ledger
 
 **Project:** `PRJ-SAAS-GROWRIXOS-001` (paths adapted for blog; ID kept stable)  
-**Root:** `web/` (`F:/PROJECTS/blog/web/`)  
+**Root:** `web/`  
 **Owner:** `@master-executor` → `@engineering-cto` / `@senior-saas-developer`  
 **execution_mode:** `unattended_chain`
 
@@ -9,32 +9,33 @@
 
 | Phase | Name | Status | Notes |
 |-------|------|--------|-------|
-| R0 | Root registration | completed | `web/` registered for `ai-content-affiliate-platform` |
-| P0 | Master planning | completed | Founder locked Master Blueprint 2026-07-31 |
-| E0 | Engineering program brief | in_progress | Master Executor unattended chain |
-| E1 | Schemas/contracts/CMS | not_started | — |
-| E2 | Frontend surfaces | not_started | — |
-| E3 | Backend/integrations | not_started | — |
-| E4 | SEO/analytics | not_started | — |
-| E5 | DevOps/CI | not_started | — |
-| E6 | Release package | not_started | Deploy human-gated |
+| R0 | Root registration | completed | `web/` registered |
+| P0 | Master planning | completed | Founder locked 2026-07-31 |
+| E0 | Engineering program brief | completed | `exports/engineering/e0-program-brief.md` |
+| E1 | Schemas/contracts/CMS | completed | contracts + SQL + Sanity schema docs |
+| E2 | Frontend surfaces | completed | launch templates + trust DS |
+| E3 | Backend/integrations | completed | APIs + stubs + protectedPrefixes |
+| E4 | SEO/analytics | completed | metadata, sitemap, GA4/events |
+| E5 | DevOps/CI | completed | env matrix + health/ci scripts |
+| E6 | Release package | completed | health:check green; AWAITING_HUMAN_DEPLOY |
 
 ## Task list
 
-- [x] Register `web/` as canonical build root for `ai-content-affiliate-platform`
+- [x] Register `web/` as canonical build root
 - [x] Repair Master Blueprint with founder decision intake and detailed delivery plans
-- [x] Founder locks Master Blueprint (`status: locked`, `lock_status: LOCKED`, `approved_by: human: founder`)
+- [x] Founder locks Master Blueprint
 - [x] Write execution plan with `execution_mode: unattended_chain`
-- [ ] Scaffold `web/` Next.js launch app
-- [ ] Implement launch templates + trust surfaces
-- [ ] Wire Sanity/Supabase/Clerk/newsletter/affiliate contracts (stub when secrets missing)
-- [ ] Pass `npm run health:check` in `web/`
-- [ ] Human deploy checklist (no production deploy)
+- [x] Scaffold `web/` Next.js launch app
+- [x] Implement launch templates + trust surfaces
+- [x] Wire Sanity/Supabase/Clerk/newsletter/affiliate contracts (stub when secrets missing)
+- [x] Pass `npm run health:check` in `web/`
+- [x] Human deploy checklist (no production deploy)
 
 ## Log
 
 | Date | Entry |
 |------|-------|
-| 2026-07-30 | Ledger created as part of AI-BOS copy into `F:/PROJECTS/blog`. No SaaS work yet. |
-| 2026-07-31 | Registered `web/` as canonical SaaS build root; Master Planner repair run `approval_ready`. |
-| 2026-07-31 | **Founder lock:** Master Blueprint set to `LOCKED` / `approved_by: human: founder`. Mirrors: founder-os exports + planning run copy; `ai-context.yaml` `master_blueprint_locked: true`, `implementation_allowed_now: true`. Execution plan written. `@master-executor` started unattended_chain E0→E6. |
+| 2026-07-30 | Ledger created. |
+| 2026-07-31 | Master Planner repair; blueprint approval_ready. |
+| 2026-07-31 | **Founder lock** + unattended_chain execution plan. |
+| 2026-07-31 | **E0–E6 complete** via `@master-executor`. Next.js app in `web/` with launch surfaces, APIs, fixtures/stubs, `npm run health:check` green. Production deploy deferred — see `web/docs/human-deploy-checklist.md`. |

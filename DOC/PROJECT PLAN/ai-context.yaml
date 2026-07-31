@@ -28,7 +28,7 @@ delivery:
   linked_prj_id: PRJ-SAAS-GROWRIXOS-001
   lane: web_saas
   canonical_build_root: F:/PROJECTS/blog/web/
-  root_status: execution_in_progress
+  root_status: launch_scaffold_ready_awaiting_human_deploy
   executor_entry_agent: AG-DLV-MASTER-EXECUTOR-001
   delivery_lead_agent: AG-DLV-SAAS-001
   engineering_lead_agent: AG-ENG-CTO-001
