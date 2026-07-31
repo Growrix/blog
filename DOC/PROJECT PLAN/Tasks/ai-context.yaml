@@ -1,0 +1,22 @@
+version: 1
+ledger: DOC/PROJECT PLAN/Tasks/tasks.md
+project:
+  slug: ai-content-affiliate-platform
+  linked_prj_id: PRJ-SAAS-GROWRIXOS-001
+  lane: web_saas
+  canonical_build_root: F:/PROJECTS/blog/web/
+  execution_root_binding: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/execution-root-binding.md
+  master_blueprint: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/master-blueprint.md
+  planning_run: DOC/output/runs/2026-07-31-1949-master-planner/planning/
+
+status:
+  bssot: locked
+  master_blueprint: blocked_decision_intake
+  implementation: blocked_until_master_blueprint_lock
+  root_registration: active
+  decision_intake: required
+  detailed_delivery_plans: required
+
+next:
+  owner: AG-STR-MASTER-PLANNER-001
+  action: collect founder decisions and create detailed frontend/backend/devops/security/testing plans before blueprint lock

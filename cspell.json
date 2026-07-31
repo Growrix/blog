@@ -1,0 +1,40 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "autoplay",
+    "Bricolage",
+    "cloudflareinsights",
+    "ScrollTrigger",
+    "BufferGeometry",
+    "domcontentloaded",
+    "Growrix",
+    "growrixos",
+    "GrowrixOS",
+    "Grotesque",
+    "JetBrains",
+    "Manrope",
+    "Pingdom",
+    "Previewable",
+    "Clerk",
+    "Supabase",
+    "Trustpilot",
+    "toolkit",
+    "toolkits",
+    "TTFB",
+    "unstable",
+    "upsell",
+    "upsells",
+    "vercel"
+  ],
+  "ignorePaths": [
+    ".next/**",
+    "node_modules/**",
+    "web/.next/**",
+    "web/node_modules/**",
+    "Frontend_Nextjs/**/node_modules/**",
+    "Frontend_Nextjs/**/.next/**",
+    "**/*.pack.gz",
+    "Ongoing DOCS/**"
+  ]
+}

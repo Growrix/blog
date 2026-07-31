@@ -1,0 +1,87 @@
+{
+  "schema": "TP-STR-MASTER-BLUEPRINT-001",
+  "project_slug": "ai-content-affiliate-platform",
+  "run_id": "2026-07-31-2017-master-planner-repair",
+  "status": "approval_ready",
+  "lock_status": "NOT_LOCKED",
+  "canonical_build_root": "F:/PROJECTS/blog/web/",
+  "features": [
+    "content_publishing",
+    "tool_catalog",
+    "reviews",
+    "comparisons",
+    "alternatives",
+    "best_lists",
+    "tutorials",
+    "category_hubs",
+    "newsletter_capture",
+    "affiliate_governance",
+    "analytics_attribution",
+    "seo_geo",
+    "automation_workflows"
+  ],
+  "launch_exclusions": [
+    "full_saas_dashboard",
+    "reader_accounts",
+    "paid_membership",
+    "community",
+    "vendor_dashboard",
+    "sold_rankings",
+    "custom_cms",
+    "production_content_automation_autonomous_publish"
+  ],
+  "integrations": {
+    "cms": "sanity",
+    "database": "supabase",
+    "auth": "clerk",
+    "transactional_email": "sendgrid",
+    "newsletter": "beehiiv",
+    "analytics": "ga4_plus_supabase_events",
+    "affiliate_networks": "partnerstack_impact_direct_saas_shortlist",
+    "deploy": "vercel",
+    "error_tracking": "sentry",
+    "ops_collab": "lark",
+    "search_console": "explicitly_deferred_human_account"
+  },
+  "decision_intake": {
+    "status": "complete",
+    "path": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/founder-decision-intake.md",
+    "blocked_items": []
+  },
+  "detailed_delivery_plans": {
+    "frontend": "complete",
+    "backend": "complete",
+    "devops": "complete",
+    "security": "complete",
+    "testing": "complete",
+    "paths": {
+      "frontend": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/frontend/frontend-delivery-plan.md",
+      "backend": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/backend/backend-api-data-plan.md",
+      "devops": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/devops/devops-release-plan.md",
+      "security": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/security/security-privacy-plan.md",
+      "testing": "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/testing/testing-release-gates-plan.md"
+    }
+  },
+  "source_documents": [
+    ".cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/business-source-of-truth.md",
+    ".cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/capability-readiness.md",
+    ".cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/execution-root-binding.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/founder-decision-intake.md",
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/specialists/01-product-ux-ssot.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/specialists/02-technical-ssot.md",
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/specialists/03-growth-monetization-ssot.md",
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/specialists/04-seo-geo-ssot.md",
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/specialists/05-automation-ssot.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/frontend/frontend-delivery-plan.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/backend/backend-api-data-plan.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/devops/devops-release-plan.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/security/security-privacy-plan.md",
+    "DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/testing/testing-release-gates-plan.md"
+  ],
+  "handoff_allowed": false,
+  "handoff_blocker": "Founder must lock Master Blueprint before @master-executor may start.",
+  "validation": {
+    "standard": "ST-STR-MASTER-PLANNING-VALIDATION-001",
+    "verdict": "passed_with_warnings"
+  }
+}

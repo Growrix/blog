@@ -1,0 +1,48 @@
+{
+  "project_slug": "ai-content-affiliate-platform",
+  "run_id": "2026-07-31-1949-master-planner",
+  "standard": "ST-STR-MASTER-PLANNING-VALIDATION-001",
+  "verdict": "blocked_external",
+  "delivery_handoff_allowed": false,
+  "handoff_blocker": "Founder decision intake and detailed frontend/backend/devops/security/testing plans are incomplete.",
+  "checks": {
+    "MPV-01": "pass",
+    "MPV-02": "pass",
+    "MPV-03": "pass",
+    "MPV-04": "pass",
+    "MPV-05": "pass",
+    "MPV-06": "pass",
+    "MPV-07": "pass",
+    "MPV-08": "pass",
+    "MPV-09": "pass",
+    "MPV-10": "fail",
+    "MPV-11": "pass",
+    "MPV-12": "pass",
+    "MPV-13": "pass",
+    "MPV-14": "pass",
+    "MPV-15": "pass",
+    "MPV-16": "fail",
+    "MPV-17": "fail",
+    "MPV-18": "fail"
+  },
+  "blockers": [
+    "Founder decision intake is missing/incomplete.",
+    "Provider decisions for CMS, DB, auth, email/newsletter, analytics, affiliate, and brand/domain are not chosen or explicitly deferred.",
+    "Detailed frontend brand/UI/UX/motion plan is missing.",
+    "Detailed backend/API/DB/auth plan is missing.",
+    "Detailed DevOps/security/testing plans are missing."
+  ],
+  "warnings": [
+    "Final public brand/domain pending.",
+    "CMS provider pending.",
+    "Newsletter provider pending.",
+    "Affiliate programs/networks and terms pending.",
+    "Analytics/Search Console/Bing Webmaster accounts pending.",
+    "Legal/disclosure regional posture pending."
+  ],
+  "source_documents": [
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/master-blueprint.md",
+    "DOC/output/runs/2026-07-31-1949-master-planner/planning/specialists/specialist-ssot-index.md"
+  ],
+  "next_required_action": "Run repaired Master Planner decision intake and detailed delivery planning before Master Blueprint lock."
+}

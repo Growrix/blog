@@ -1,0 +1,48 @@
+{
+  "standard": "ST-STR-MASTER-PLANNING-VALIDATION-001",
+  "run_id": "2026-07-31-2017-master-planner-repair",
+  "project_slug": "ai-content-affiliate-platform",
+  "verdict": "passed_with_warnings",
+  "status": "passed_with_warnings",
+  "pre_planning": "passed",
+  "pre_build": "passed_with_warnings",
+  "checks": {
+    "MPV-01": "pass",
+    "MPV-02": "pass",
+    "MPV-03": "pass",
+    "MPV-04": "pass",
+    "MPV-05": "pass",
+    "MPV-06": "pass",
+    "MPV-07": "pass",
+    "MPV-08": "pass",
+    "MPV-09": "pass",
+    "MPV-10": "warning",
+    "MPV-11": "pass",
+    "MPV-12": "pass",
+    "MPV-13": "pass",
+    "MPV-14": "pass",
+    "MPV-15": "pass",
+    "MPV-16": "pass",
+    "MPV-17": "pass",
+    "MPV-18": "pass"
+  },
+  "blockers": [],
+  "warnings": [
+    "Final public brand name and domain remain explicitly deferred.",
+    "Search Console / Bing Webmaster account connection remains a human launch step.",
+    "Affiliate program applications and terms review remain required before monetized publishing.",
+    "Live Sanity/Supabase/Clerk/SendGrid/Beehiiv/GA4/Sentry/Lark secrets are not yet provisioned."
+  ],
+  "decision_intake_status": "complete",
+  "detailed_delivery_plans": {
+    "frontend": "present",
+    "backend": "present",
+    "devops": "present",
+    "security": "present",
+    "testing": "present"
+  },
+  "blueprint_status": "approval_ready",
+  "lock_status": "NOT_LOCKED",
+  "delivery_handoff_allowed": false,
+  "delivery_handoff_note": "Allowed only after founder sets lock_status=LOCKED on the Master Blueprint."
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "ai-content-affiliate-platform",
+  "name": "AI Content and Affiliate Platform",
+  "status": "bssot_locked_ready_for_master_planner",
+  "scope": "project",
+  "owner": "human: founder",
+  "created": "2026-07-30",
+  "updated": "2026-07-31",
+  "active_artifact": "exports/business-source-of-truth.md",
+  "artifact_status": "locked",
+  "next_owner": "AG-STR-MASTER-PLANNER-001",
+  "linked_prj_id": "PRJ-SAAS-GROWRIXOS-001",
+  "delivery_lane": "web_saas",
+  "canonical_build_root": "F:/PROJECTS/blog/web/",
+  "canonical_build_root_status": "registered_empty_root",
+  "executor_entry_agent": "AG-DLV-MASTER-EXECUTOR-001",
+  "delivery_lead_agent": "AG-DLV-SAAS-001",
+  "notes": "Founder locked the B-SSOT on 2026-07-31. The canonical execution root is registered as F:/PROJECTS/blog/web/ for Master Planner and Master Executor. Next step is Master Planner orchestration for specialist SSOTs and Master Blueprint compilation."
+}

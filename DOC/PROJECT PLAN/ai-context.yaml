@@ -1,0 +1,54 @@
+version: 1
+project:
+  slug: ai-content-affiliate-platform
+  name: AI Content and Affiliate Platform
+  business_ssot: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/business-source-of-truth.md
+  business_ssot_status: locked
+  readiness: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/capability-readiness.md
+  execution_root_binding: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/execution-root-binding.md
+  founder_decision_intake: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/founder-decision-intake.md
+  master_blueprint: .cursor/brain/founder-os-memory/projects/ai-content-affiliate-platform/exports/master-blueprint.md
+  master_blueprint_status: approval_ready
+  master_blueprint_lock_status: NOT_LOCKED
+  planning_run: DOC/output/runs/2026-07-31-2017-master-planner-repair/planning/
+  prior_blocked_planning_run: DOC/output/runs/2026-07-31-1949-master-planner/planning/
+
+stack:
+  cms: sanity
+  database: supabase
+  auth: clerk
+  transactional_email: sendgrid
+  newsletter: beehiiv
+  analytics: ga4_plus_supabase_events
+  deploy: vercel
+  error_tracking: sentry
+  ops_collab: lark
+
+delivery:
+  linked_prj_id: PRJ-SAAS-GROWRIXOS-001
+  lane: web_saas
+  canonical_build_root: F:/PROJECTS/blog/web/
+  root_status: registered_empty_root
+  executor_entry_agent: AG-DLV-MASTER-EXECUTOR-001
+  delivery_lead_agent: AG-DLV-SAAS-001
+  engineering_lead_agent: AG-ENG-CTO-001
+
+planning_gate:
+  next_owner: human: founder
+  master_blueprint_required: true
+  master_blueprint_created: true
+  master_blueprint_locked: false
+  decision_intake_required: true
+  decision_intake_complete: true
+  detailed_delivery_plans_required: true
+  detailed_delivery_plans_complete: true
+  validation_verdict: passed_with_warnings
+  implementation_allowed_now: false
+  reason: Master Blueprint is approval_ready. Founder must lock it before @master-executor may scaffold or build in web/.
+
+execution_gates:
+  verify_command: npm run health:check
+  verify_cwd: web/
+  pre_push_verify_command: npm run ci:check --prefix web
+  pre_push_verify_cwd: .
+  deploy_requires_human_approval: true

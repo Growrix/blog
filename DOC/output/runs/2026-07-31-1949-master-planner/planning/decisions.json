@@ -1,0 +1,41 @@
+{
+  "project_slug": "ai-content-affiliate-platform",
+  "run_id": "2026-07-31-1949-master-planner",
+  "template_choice": {
+    "selected": "content_affiliate_saas_staged",
+    "alternatives_rejected": [
+      "saas_first_launch",
+      "generic_directory_first",
+      "community_first",
+      "custom_cms_first"
+    ],
+    "reason": "The locked B-SSOT prioritizes trust-first affiliate media and newsletter capture before premium, community, or SaaS expansion."
+  },
+  "feature_to_owner": {
+    "product_ux": "AG-BP-DIR-001",
+    "technical_architecture": "AG-ENG-CTO-001",
+    "growth_monetization": "AG-GRO-CMO-001",
+    "seo_geo": "AG-GRO-SEO-LEAD-001",
+    "automation_workflows": "AG-PLT-AUTOMATION-001",
+    "execution_after_lock": "AG-DLV-MASTER-EXECUTOR-001"
+  },
+  "locked_decisions_preserved": [
+    "Affiliate-first launch",
+    "Trust-first editorial positioning",
+    "Newsletter from launch",
+    "No sold rankings",
+    "No fake hands-on testing",
+    "SaaS delayed until validated pain",
+    "Planning files stay outside web/",
+    "Future implementation root is F:/PROJECTS/blog/web/"
+  ],
+  "deferred": [
+    "Final public brand and domain",
+    "CMS provider",
+    "Newsletter provider",
+    "Analytics stack",
+    "Affiliate programs/networks",
+    "Search Console and webmaster accounts",
+    "Legal/disclosure regional posture"
+  ]
+}

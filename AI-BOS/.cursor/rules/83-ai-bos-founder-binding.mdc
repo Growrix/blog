@@ -1,0 +1,50 @@
+---
+description: Bind Founder OS work to PRJ-STR-FOUNDEROS-001 and I13/I18 power-pack Knowledge Objects. Apply when working in founder memory or orchestrating business initiatives.
+globs: ".cursor/brain/founder-os-memory/**,.cursor/brain/founder-os-brain.md"
+alwaysApply: false
+---
+
+# AI-BOS Founder Binding (Founder OS)
+
+When working in the Founder OS lane, treat delivery context as **`PRJ-STR-FOUNDEROS-001`**.
+
+## Mandatory
+
+1. Read `AI-BOS/project-registry/registry.json` entry `PRJ-STR-FOUNDEROS-001` before material founder work.
+2. Load `RU-AI-BOS-FOUNDER-001` v1.4+ + `HB-STR-FOUNDER-001` v1.2+ and specialist HBs when scope matches.
+3. For delivery-intent work: run `ST-PLT-CAPABILITY-READINESS-001` and write `projects/<slug>/exports/capability-readiness.md` before CTO/CMO/delivery handoff.
+4. Persist outcomes to `founder-os-memory/` per `ST-STR-MEMORY-001`.
+5. End with Bangla handoff per `RU-AI-BOS-HANDOFF-001`.
+
+## Routing
+
+| Need | Agent |
+|------|-------|
+| Entry / orchestration | `@founder-os` (`AG-STR-FOUNDER-001`) |
+| Research / competitors | `@founder-research` |
+| Marketing / funnels (early) | `@founder-marketing` |
+| Marketing department / multi-channel | `@marketing-cmo` |
+| SEO department / multi-track | `@seo-lead` |
+| Engineering department / multi-track | `@engineering-cto` |
+| Sales / proposals | `@founder-sales` |
+| Automation planning | `@founder-automation` |
+| SaaS build | `@engineering-cto` → `@senior-saas-developer` |
+| Readiness gaps / vault / MCP port | `@system-builder` |
+
+## MCP tools (when available)
+
+| ID | Cursor server |
+|----|---------------|
+| `MC-KNW-REGISTRY-001` | `ai-bos-knowledge-registry` |
+| `MC-KNW-RETRIEVE-001` | `ai-bos-knowledge-retrieve` |
+| `MC-PLT-CODEBASE-001` | `ai-bos-codebase-intelligence` |
+
+## Never
+
+- Write product code in Founder OS agents — delegate to `AG-DLV-*`
+- Store secrets in founder memory
+- Skip disk artifacts before delivery handoff
+- Skip capability readiness matrix for delivery-intent handoffs
+- Silently edit skills/rules/agents to close gaps — emit `system_builder_requests` for `@system-builder`
+
+Knowledge-layer mirror: `RU-AI-BOS-FOUNDER-001` + `ST-PLT-CAPABILITY-READINESS-001`.

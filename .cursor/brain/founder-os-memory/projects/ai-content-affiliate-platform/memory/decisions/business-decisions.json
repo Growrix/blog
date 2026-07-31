@@ -1,0 +1,149 @@
+{
+  "document_id": "BSSOT-AI-CONTENT-AFFILIATE-001",
+  "project_slug": "ai-content-affiliate-platform",
+  "status": "locked",
+  "locked_at": "2026-07-31",
+  "locked_by": "human: founder",
+  "created": "2026-07-30",
+  "source_artifact": "exports/business-source-of-truth.md",
+  "decisions": [
+    {
+      "id": "BD-001",
+      "decision": "Launch first as a trust-first affiliate media platform.",
+      "reasoning": "Affiliate content can generate revenue immediately while building compounding search and newsletter assets.",
+      "alternatives_considered": ["SaaS-first launch", "generic directory-first launch", "community-first launch"],
+      "risks": ["Affiliate bias perception", "SEO ramp time"],
+      "long_term_impact": "Creates revenue and audience insight before larger product investment."
+    },
+    {
+      "id": "BD-002",
+      "decision": "Focus on AI tools and adjacent business software for founders, creators, agencies, and operators.",
+      "reasoning": "The AI market has high discovery pain, frequent product changes, and strong affiliate potential.",
+      "alternatives_considered": ["All software categories", "consumer gadgets", "regulated financial products"],
+      "risks": ["AI category saturation", "rapid product churn"],
+      "long_term_impact": "Builds authority in a fast-growing market with future SaaS opportunities."
+    },
+    {
+      "id": "BD-003",
+      "decision": "Use buyer-intent content as the launch revenue engine.",
+      "reasoning": "Reviews, comparisons, alternatives, best lists, tutorials, and hubs map directly to buyer decisions.",
+      "alternatives_considered": ["News-first publishing", "social-only content", "documentation-only content"],
+      "risks": ["Competitive keywords", "freshness burden"],
+      "long_term_impact": "Creates evergreen assets that support affiliate, newsletter, directory, and SaaS expansion."
+    },
+    {
+      "id": "BD-004",
+      "decision": "Build owned audience through newsletter capture from launch.",
+      "reasoning": "Owned distribution reduces dependence on search and supports future products.",
+      "alternatives_considered": ["Delay newsletter", "SEO-only growth"],
+      "risks": ["Slow early subscriber growth"],
+      "long_term_impact": "Supports retention, community, premium membership, and SaaS validation."
+    },
+    {
+      "id": "BD-005",
+      "decision": "Delay community until audience traction exists.",
+      "reasoning": "A community without audience density weakens trust and creates moderation overhead.",
+      "alternatives_considered": ["Launch community immediately", "Never build community"],
+      "risks": ["Missed early engagement"],
+      "long_term_impact": "Protects focus while preserving community as a future retention and insight asset."
+    },
+    {
+      "id": "BD-006",
+      "decision": "Delay SaaS products until repeated audience pain is validated.",
+      "reasoning": "SaaS investment should follow observed, repeated, monetizable user problems.",
+      "alternatives_considered": ["Build SaaS immediately", "Never build SaaS"],
+      "risks": ["Delayed product upside"],
+      "long_term_impact": "Keeps the early business capital-efficient and insight-driven."
+    },
+    {
+      "id": "BD-007",
+      "decision": "Editorial rankings cannot be sold.",
+      "reasoning": "Trust is the long-term moat; paid ranking undermines user confidence.",
+      "alternatives_considered": ["Sell top placement", "Ban all sponsorships"],
+      "risks": ["Lower short-term sponsor revenue"],
+      "long_term_impact": "Preserves credibility and repeat audience value."
+    },
+    {
+      "id": "BD-008",
+      "decision": "Use an internal working name until the founder approves the public brand.",
+      "reasoning": "No final public brand was supplied.",
+      "alternatives_considered": ["Invent a brand", "Block all planning until naming"],
+      "risks": ["Creative work needs final naming later"],
+      "long_term_impact": "Allows business architecture to proceed without pretending the brand is finalized."
+    },
+    {
+      "id": "BD-009",
+      "decision": "Assume English-first global launch unless the founder changes the market.",
+      "reasoning": "AI/software affiliate and review demand is globally addressable and English has broad tool-market coverage.",
+      "alternatives_considered": ["Bangla-first launch", "Region-specific launch"],
+      "risks": ["Less local differentiation"],
+      "long_term_impact": "Maximizes affiliate and search opportunity while remaining easy to revise."
+    },
+    {
+      "id": "BD-010",
+      "decision": "Avoid regulated advice categories at launch.",
+      "reasoning": "Medical, legal, financial, and safety-critical recommendations increase compliance and trust risk.",
+      "alternatives_considered": ["Include all high-commission categories", "Rely only on disclaimers"],
+      "risks": ["Missed high-value affiliate opportunities"],
+      "long_term_impact": "Protects the brand during early trust formation."
+    },
+    {
+      "id": "BD-011",
+      "decision": "Treat the AI tool directory as a decision support layer, not the whole business.",
+      "reasoning": "Existing directories compete on volume; differentiation comes from trusted decisions and practical guidance.",
+      "alternatives_considered": ["Largest-directory strategy", "No directory"],
+      "risks": ["Directory freshness workload"],
+      "long_term_impact": "Supports SEO, discovery, internal links, and future data products."
+    },
+    {
+      "id": "BD-012",
+      "decision": "Prefer recurring affiliate programs with strong retention.",
+      "reasoning": "Recurring commission improves revenue durability versus one-time payouts.",
+      "alternatives_considered": ["Highest one-time payout only", "Ignore commission structure"],
+      "risks": ["Best-fit tools may not always pay recurring commissions"],
+      "long_term_impact": "Builds more stable revenue while preserving editorial flexibility."
+    },
+    {
+      "id": "BD-013",
+      "decision": "Content must include negative-fit guidance.",
+      "reasoning": "Explaining who a tool is not for increases trust and reduces poor-fit conversions.",
+      "alternatives_considered": ["Only list benefits", "Publish only positive reviews"],
+      "risks": ["Some offers may convert less"],
+      "long_term_impact": "Builds audience trust and brand differentiation."
+    },
+    {
+      "id": "BD-014",
+      "decision": "Tutorials are part of launch content.",
+      "reasoning": "Users need help using tools after choosing them, and tutorials increase trust and conversion.",
+      "alternatives_considered": ["Reviews only", "Directory only"],
+      "risks": ["More editorial effort"],
+      "long_term_impact": "Creates depth, retention, and future product insight."
+    },
+    {
+      "id": "BD-015",
+      "decision": "Premium membership comes after proven repeat demand.",
+      "reasoning": "Paid membership needs trust, cadence, and clear member value.",
+      "alternatives_considered": ["Launch membership immediately", "Never monetize audience directly"],
+      "risks": ["Delayed membership revenue"],
+      "long_term_impact": "Increases the chance that premium products solve real problems."
+    }
+  ],
+  "approval_gate": {
+    "founder_approval_required": false,
+    "approval_status": "founder_approved_locked",
+    "next_owner": "AG-STR-MASTER-PLANNER-001",
+    "implementation_allowed": false,
+    "implementation_blocker": "Master Blueprint must still be compiled, validated, and founder-locked before execution.",
+    "lock_note": "Public brand/domain and provider choices remain human-owned launch decisions, not blockers for Master Planner orchestration."
+  },
+  "execution_binding": {
+    "registered_at": "2026-07-31",
+    "registered_by": "AG-STR-FOUNDER-001",
+    "canonical_build_root": "F:/PROJECTS/blog/web/",
+    "delivery_lane": "web_saas",
+    "linked_prj_id": "PRJ-SAAS-GROWRIXOS-001",
+    "executor_entry_agent": "AG-DLV-MASTER-EXECUTOR-001",
+    "delivery_lead_agent": "AG-DLV-SAAS-001",
+    "binding_note": "Registered before Master Planner so downstream planning and execution target the correct e2e build root."
+  }
+}

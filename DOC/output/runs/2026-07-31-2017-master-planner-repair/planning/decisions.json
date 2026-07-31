@@ -1,0 +1,56 @@
+{
+  "run_id": "2026-07-31-2017-master-planner-repair",
+  "project_slug": "ai-content-affiliate-platform",
+  "feature_to_integration": {
+    "cms": "sanity",
+    "database": "supabase",
+    "auth": "clerk",
+    "transactional_email": "sendgrid",
+    "newsletter": "beehiiv",
+    "analytics": "ga4_plus_supabase_events",
+    "deploy": "vercel",
+    "error_tracking": "sentry",
+    "ops_collab": "lark",
+    "affiliate_tracking": "first_party_supabase_redirect"
+  },
+  "founder_inputs": {
+    "cms": "sanity",
+    "database": "supabase",
+    "auth": "clerk",
+    "email": "sendgrid",
+    "ops_collab": "lark",
+    "remainder": "master_planner_best_fit_defaults"
+  },
+  "template_choice": {
+    "selected": "content_affiliate_media_on_web_saas",
+    "alternatives_rejected": [
+      "saas_first_workspace",
+      "sites_html_preview_only",
+      "custom_cms_at_launch"
+    ],
+    "reason": "Matches locked B-SSOT revenue-media launch while keeping future SaaS path in web/"
+  },
+  "best_fit_defaults": [
+    "beehiiv_for_newsletter",
+    "ga4_plus_first_party_events",
+    "vercel_deploy",
+    "sentry_errors",
+    "partnerstack_impact_direct_affiliate_shortlist",
+    "no_reader_auth_at_launch",
+    "sponsorship_deferred",
+    "inter_source_serif_trust_editorial_ui"
+  ],
+  "explicit_deferrals": [
+    "final_public_brand_name",
+    "domain_dns",
+    "search_console_bing_accounts",
+    "affiliate_program_terms_review",
+    "live_provider_secrets_creation"
+  ],
+  "deferred": [
+    "reader_membership",
+    "premium_community",
+    "vendor_dashboard",
+    "full_saas_products"
+  ]
+}
