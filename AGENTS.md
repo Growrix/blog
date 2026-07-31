@@ -88,3 +88,15 @@ Also run `ReadLints` on every touched file and keep root `cspell.json` updated f
 | SaaS app | `@engineering-cto` / `@senior-saas-developer` | `web/` + `DOC/PROJECT PLAN/` |
 | Marketing / SEO | `@marketing-cmo` / `@seo-lead` | `.cursor/brain/founder-os-memory/projects/<slug>/` |
 | AI-BOS structure | `@system-builder` | `AI-BOS/` |
+
+## Cursor Cloud specific instructions
+
+This repo is currently **planning/knowledge-vault only** — the app lanes are placeholders (`web/` holds just `.gitkeep`; `sites/`, `Frontend_Nextjs/`, `blueprints/` do not exist on disk yet). There is **no long-running web server to boot**. The only executable code is three Node.js **MCP stdio servers** under `AI-BOS/mcp/` (`knowledge-registry`, `knowledge-retrieve`, `codebase-intelligence`), wired into `.cursor/mcp.json`.
+
+- **Runtime:** Node ≥18 (VM has Node 22). No env vars, database, or secrets required (`AI-BOS/ENV.example` / `AI-BOS/RUN.md`).
+- **Dependencies:** installed per-server by the startup update script (`npm install` in each `AI-BOS/mcp/*`). Each server declares one dep (`@modelcontextprotocol/sdk`) and has its own `package-lock.json`; there is no root `package.json` or workspace.
+- **These are stdio servers, not HTTP services** — do not expect a port. Cursor spawns them as `node AI-BOS/mcp/<server>/index.js` from the repo root; run them the same way from `/workspace` so their relative paths resolve (they compute `AI_BOS_ROOT` from `__dirname`).
+- **Quick health check:** `npm run smoke --prefix AI-BOS/mcp/knowledge-registry` (validates the registry loads — expects ~137 objects).
+- **End-to-end check:** act as an MCP client (SDK `Client` + `StdioClientTransport`) to `initialize` → `listTools` → `callTool`. Because packages are ESM, run any harness from **inside** a server directory (or set its `node_modules` as the resolution root) so `@modelcontextprotocol/sdk` resolves.
+- **`codebase.generate_snapshot` writes to `.cursor/brain/codebase-snapshots/`**, which is not gitignored — it dirties the tree. Delete that directory after testing so you don't commit generated snapshots.
+- No lint or automated test suite is configured for the MCP servers; `smoke` + the MCP client round-trip are the verification path.
