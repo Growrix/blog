@@ -136,7 +136,7 @@ Use this structure when reporting work:
 - **Delivery-lane execution:** hand off to the appropriate phase skill after the system layer is aligned. Reference exact skill names from [registry/lanes-index.md](registry/lanes-index.md).
 - **Isolated local system:** align the isolated pattern first per [isolated-local-system.md](isolated-local-system.md).
 - **Single-artifact authoring:** use Mode 2 in [agent-authoring-modes.md](agent-authoring-modes.md) once shared-system routing is settled.
-- **Handoffs are user-routing guidance**, not hidden autonomous orchestration. Use the Task tool only when the environment truly supports it and the user expects parallel exploration.
+- **Handoffs are user-routing guidance**, not hidden autonomous orchestration — **default**. Exception: `RU-AI-BOS-UNATTENDED-CHAIN-001` allows `@master-executor` to `runtime_subagent_invoke` specialists when `execution_mode: unattended_chain` is disk-recorded. Use the Task tool for that governed chain or when the user expects parallel exploration.
 
 ## Additional Resources
 

@@ -27,7 +27,7 @@ disable-model-invocation: true
 ## Read First
 
 1. [references/ai-bos-binding.md](references/ai-bos-binding.md) — **required for Growrixos `web/`** (`PRJ-SAAS-GROWRIXOS-001` + AI-BOS KO IDs)
-1b. `HB-DLV-SAAS-ORCH-001`, `RU-AI-BOS-HANDOFF-001`, `RU-AI-BOS-VAULT-001`
+1b. `HB-DLV-SAAS-ORCH-001`, `RU-AI-BOS-HANDOFF-001`, `RU-AI-BOS-UNATTENDED-CHAIN-001`, `RU-AI-BOS-VAULT-001`
 2. [workflow-spec.md](workflow-spec.md) — modes, phases, failure modes, output format
 3. [project-discovery.md](project-discovery.md) — runtime project discovery (Option C)
 4. [quality-gates.md](quality-gates.md) — generic QG1–QG8 acceptance gates
@@ -86,7 +86,8 @@ Append a session audit log entry after every material run — see [session-audit
 - Defer agent-system, skill, rule, hook, registry, or lane changes to `@system-builder`.
 - Do not replace phased delivery lanes; hand off when a locked phase plan owns the work.
 - Use Cursor tools (Read, Grep, Glob, Shell, Write, StrReplace, ReadLints) — not legacy agent tool names.
-- Handoffs are user-routing (`@skill-name`), not autonomous orchestration.
+- Handoffs are user-routing (`@skill-name`), not autonomous orchestration — **default**.
+- **Child of `unattended_chain`:** when invoked by `@master-executor` under disk-recorded `execution_mode: unattended_chain` (`RU-AI-BOS-UNATTENDED-CHAIN-001`), complete the assigned phase scope, update the ledger with evidence, and return results to the parent. Do **not** emit an interactive “choose next agent” menu that halts the parent mid-phase. Session-end Bangla menu is the parent’s responsibility (or yours only if you are the top-level session).
 
 ## Human Interaction
 
@@ -145,12 +146,13 @@ Every material run emits:
 4. **Plan or Change Set** — governing plan update or minimal edit list
 5. **Validation Results** — gate pass/fail matrix with evidence; N/A rationales
 6. **Remaining Gaps** — `missing_knowledge`, blockers, handoffs
-7. **পরবর্তী ধাপ (সহজ বাংলা)** — required after material work per **`RU-AI-BOS-HANDOFF-001` v1.1.0** (`AI-BOS/knowledge/rules/RU-AI-BOS-HANDOFF-001-next-agent-suggestion.md`). Simple Bangla for a beginner SaaS developer: one concrete example per suggested `@agent`, max 3 options, human chooses. Wrong-agent → **`## ভুল এজেন্ট — থামছি`**. Full template lives in the KO — do not duplicate here.
+7. **পরবর্তী ধাপ (সহজ বাংলা)** — required after material work when this skill is the **top-level** session, per **`RU-AI-BOS-HANDOFF-001` v1.2.0**. When running as a **child of `unattended_chain`**, return phase evidence to `@master-executor` instead of pausing for human agent selection. Wrong-agent → **`## ভুল এজেন্ট — থামছি`**. Full template lives in the KO — do not duplicate here.
 
 ## Handoff
 
 | Skill | When |
 |-------|------|
+| `@master-executor` | Parent unattended_chain / execution orchestration owns E0–E6 |
 | `@task-ledger` | All material work — ledger read/update at start and after each step |
 | `@senior-frontend-specialist` | UI/DS scope dominates; agency frontend build in `web/` or `Frontend_Nextjs/` |
 | `@senior-backend-devops-developer` | Backend/API/integration/DevOps scope dominates — services, webhooks, data, release prep |

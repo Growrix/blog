@@ -4,7 +4,7 @@ title: AI-BOS Execution Architecture
 type: architecture
 category: governance
 domain: ai-bos
-version: 1.0.0
+version: 1.0.1
 status: active
 owner: AI-BOS
 visibility: internal
@@ -24,8 +24,9 @@ related:
   - orchestration
   - execution-lifecycle
   - human-in-the-loop
+  - unattended_chain
 review_cycle: quarterly
-last_review: 2026-07-16
+last_review: 2026-07-31
 priority: critical
 tags:
   - ai-bos
@@ -166,7 +167,9 @@ Phase 7 declared handoffs as contracts (`to`, `when`, `passes`, `expects`). Phas
 4. The human or target agent executes the handoff; the result is recorded in `expects`.
 5. The originating agent resumes; the handoff result is part of its execution context.
 
-**Rule:** Handoffs are user-routing guidance, not autonomous sub-agent calls (per `@system-builder` SKILL.md). The execution engine surfaces the handoff; it does not auto-invoke a sub-agent.
+**Rule (default):** Handoffs are user-routing guidance, not autonomous sub-agent calls (per `@system-builder` SKILL.md). The execution engine surfaces the handoff; it does not auto-invoke a sub-agent.
+
+**Approved exception (`RU-AI-BOS-UNATTENDED-CHAIN-001`):** When a run records `execution_mode: unattended_chain` on disk and the Master Blueprint is locked, `AG-DLV-MASTER-EXECUTOR-001` may use `runtime_subagent_invoke` as the runtime projection of orchestration pattern `sequential` + governed specialist handoffs for phases E0→E6. This is not a license for arbitrary agents to auto-chain. Secrets, production deploy, and unlocked blueprints remain `human_gated`. Vendor-independent term: `runtime_subagent_invoke` (Cursor Task/subagent is one projection only — do not embed vendor APIs in Workflow KOs).
 
 ### Human-in-the-loop gates
 
@@ -256,7 +259,7 @@ These mappings are illustrative; concrete workflow definitions are authored in P
 ## Anti-patterns
 
 - Storing executions in a registry (executions are transient; registries are for permanent objects).
-- Letting an execution engine auto-invoke sub-agents for handoffs (violates the "handoffs are user-routing guidance" rule).
+- Letting an execution engine auto-invoke sub-agents for handoffs outside an active `unattended_chain` mode governed by `RU-AI-BOS-UNATTENDED-CHAIN-001` (default remains user-routing guidance).
 - Treating `blocked_on_human` as a failure or auto-retrying past it.
 - Retrying non-idempotent steps automatically.
 - Silent failures (every failure must be logged in provenance).
@@ -284,3 +287,4 @@ These mappings are illustrative; concrete workflow definitions are authored in P
 | Version | Date | Change |
 |---------|------|--------|
 | 1.0.0 | 2026-07-16 | Initial Phase 9 Execution Architecture — execution context, 6-state lifecycle, 6 orchestration patterns, handoff execution semantics, 4 human-in-the-loop gate types, failure/recovery/idempotency, mandatory provenance, vendor-independent runtime projection. Awaiting user approval. |
+| 1.0.1 | 2026-07-31 | I22 — soft-amend handoff execution: approved `unattended_chain` exception via `RU-AI-BOS-UNATTENDED-CHAIN-001` / `runtime_subagent_invoke`. |

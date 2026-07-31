@@ -1,14 +1,16 @@
 ---
-description: Derived install — Bangla beginner next-step guidance. SSOT RU-AI-BOS-HANDOFF-001 v1.1.
+description: Derived install — Bangla beginner next-step guidance. SSOT RU-AI-BOS-HANDOFF-001 v1.2 + unattended_chain.
 alwaysApply: true
 ---
 
 # Next-Agent Suggestion (host derived)
 
-**SSOT:** `AI-BOS/knowledge/rules/RU-AI-BOS-HANDOFF-001-next-agent-suggestion.md` (v1.1.0)  
+**SSOT:** `AI-BOS/knowledge/rules/RU-AI-BOS-HANDOFF-001-next-agent-suggestion.md` (v1.2.0)  
+**Exception:** `AI-BOS/knowledge/rules/RU-AI-BOS-UNATTENDED-CHAIN-001.md`  
 **Vault rule copy:** `AI-BOS/.cursor/rules/81-agent-handoff-suggestion.mdc`
 
-1. After material work → **`## পরবর্তী ধাপ (সহজ বাংলা)`** — simple Bangla, one example per suggestion, beginner SaaS tone; suggestions are **optional**.
+1. After material work (interactive / top-level) → **`## পরবর্তী ধাপ (সহজ বাংলা)`** — simple Bangla, one example per suggestion, beginner SaaS tone; suggestions are **optional**.
 2. Wrong agent → **`## ভুল এজেন্ট — থামছি`** in Bangla; name correct `@agent` (AG-*); stop editing.
+3. When `execution_mode: unattended_chain` is active on disk, `@master-executor` may chain specialists mid-phase; children return evidence without interactive next-agent pauses. Session-end Bangla menu still required.
 
 Routing: `AI-BOS/agent-registry/registry.json` + `AI-BOS/.cursor/brain/lane-router.yaml`.

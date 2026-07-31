@@ -4,7 +4,7 @@ title: Next-Agent Suggestion and Wrong-Agent STOP
 type: rule
 category: governance
 domain: ai-bos
-version: 1.1.0
+version: 1.2.0
 status: active
 owner: AI-BOS
 visibility: internal
@@ -16,6 +16,7 @@ consumers:
   - AG-DLV-SAAS-001
   - AG-DLV-FE-001
   - AG-DLV-BE-001
+  - AG-DLV-MASTER-EXECUTOR-001
   - AG-KNW-ARCH-001
   - AG-KNW-VALID-001
 dependencies:
@@ -23,13 +24,15 @@ dependencies:
   - AR-AI-BOS-009
   - ST-AGT-001
   - RU-AI-BOS-VAULT-001
+  - RU-AI-BOS-UNATTENDED-CHAIN-001
 related:
   - handoff
   - routing
   - orchestration
   - bangla-beginner-guidance
+  - unattended_chain
 review_cycle: quarterly
-last_review: 2026-07-18
+last_review: 2026-07-31
 priority: critical
 tags:
   - ai-bos
@@ -54,12 +57,13 @@ Applies to **all** registered AI-BOS agents (`AG-*`) and their vault runtime pro
 
 ## Principles
 
-1. Handoffs are user-routing guidance, not hidden autonomous orchestration (AR-AI-BOS-009).
-2. **Humans choose** the next agent; agents recommend only.
+1. Handoffs are user-routing guidance, not hidden autonomous orchestration (AR-AI-BOS-009) — **default**.
+2. **Humans choose** the next agent; agents recommend only — **default interactive mode**.
 3. Suggestions are **optional** — the human is never obligated to follow them.
 4. Wrong-agent detection protects scope boundaries and vault lanes.
 5. Suggestions cite agent IDs and vault runtime `@names` for copy-paste.
 6. **Bangla primary** for human-facing explanation; technical IDs stay in English for invocation.
+7. **Exception:** when `RU-AI-BOS-UNATTENDED-CHAIN-001` is active (`execution_mode: unattended_chain` recorded on disk), `AG-DLV-MASTER-EXECUTOR-001` may mid-phase `runtime_subagent_invoke` specialists without human `@agent` selection. Bangla next-step menu is still required at **session end** or hard stop.
 
 ## Standards
 
@@ -144,8 +148,8 @@ If the request clearly belongs to another agent:
 
 - English-only one-line suggestions without Bangla explanation.
 - Ending a material run with no next-step guidance.
-- Auto-invoking another agent without human selection.
-- Endless suggestion chains without pausing for human choice.
+- Auto-invoking another agent without human selection **outside** an active `unattended_chain` mode (`RU-AI-BOS-UNATTENDED-CHAIN-001`).
+- Endless suggestion chains without pausing for human choice (interactive mode).
 - Jargon-heavy Bangla that assumes senior dev knowledge.
 - Suggesting agents whose files are not in the vault (violates RU-AI-BOS-VAULT-001).
 - Continuing work after recognizing a wrong-agent selection.
@@ -155,12 +159,14 @@ If the request clearly belongs to another agent:
 - AR-AI-BOS-007 — handoff contracts
 - AR-AI-BOS-009 — handoff execution semantics
 - RU-AI-BOS-VAULT-001
+- RU-AI-BOS-UNATTENDED-CHAIN-001 — opt-in unattended chain exception
 
 ## Related Knowledge Objects
 
 - HB-PLT-SYSBUILD-001
 - RU-AI-BOS-SAAS-001
 - HB-DLV-SAAS-ORCH-001
+- HB-DLV-MASTER-EXECUTOR-001
 
 ## Change History
 
@@ -168,3 +174,4 @@ If the request clearly belongs to another agent:
 |---------|------|--------|
 | 1.0.0 | 2026-07-18 | Initial next-agent suggestion rule (I10). |
 | 1.1.0 | 2026-07-18 | Bangla beginner template + optional-choice discipline (I11). |
+| 1.2.0 | 2026-07-31 | I22 — exception pointer for `RU-AI-BOS-UNATTENDED-CHAIN-001`; soften auto-invoke anti-pattern. |

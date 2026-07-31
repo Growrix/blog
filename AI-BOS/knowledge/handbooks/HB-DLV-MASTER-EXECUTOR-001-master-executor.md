@@ -4,7 +4,7 @@ title: Master Executor Handbook — Execution Orchestrator
 type: handbook
 category: delivery
 domain: ai-bos
-version: 1.0.0
+version: 1.1.0
 status: active
 owner: AI-BOS
 visibility: internal
@@ -24,10 +24,12 @@ dependencies:
   - ST-STR-MASTER-PLANNING-VALIDATION-001
   - WF-ENG-PROGRAM-001
   - RU-AI-BOS-HANDOFF-001
+  - RU-AI-BOS-UNATTENDED-CHAIN-001
 related:
   - master-executor
   - execution-orchestrator
   - production-ready
+  - unattended_chain
 review_cycle: quarterly
 last_review: 2026-07-31
 priority: critical
@@ -54,10 +56,11 @@ Define how `AG-DLV-MASTER-EXECUTOR-001` drives an **approved/locked** Master Blu
 Thin **execution orchestration** only. Owns:
 
 1. Confirm Master Blueprint is locked
-2. Build an execution phase plan from the blueprint
-3. Route frontend, backend/API, integration, devops, SEO, analytics, and QA agents
-4. Enforce phase-end gates via `ST-DLV-EXECUTION-PHASE-GATES-001`
-5. Stop before production deploy unless human-approved
+2. Detect/write `execution_mode` (`interactive` default or `unattended_chain`)
+3. Build an execution phase plan from the blueprint
+4. Route or `runtime_subagent_invoke` frontend, backend/API, integration, devops, SEO, analytics, and QA agents
+5. Enforce phase-end gates via `ST-DLV-EXECUTION-PHASE-GATES-001`
+6. Stop before production deploy unless human-approved
 
 Does **not** replace `@engineering-cto`, `@senior-saas-developer`, frontend/backend/devops/QA specialists, or `@marketing-cmo` / `@seo-lead` for non-code growth work.
 
@@ -67,24 +70,32 @@ Does **not** replace `@engineering-cto`, `@senior-saas-developer`, frontend/back
 |-------|------|
 | `@founder-os` | Business authority + lock confirmation |
 | `@master-planner` | Planning coordination (upstream) |
-| `@master-executor` | Execution coordination + gate enforcement |
+| `@master-executor` | Execution coordination + gate enforcement; sole unattended-chain orchestrator |
 | `@engineering-cto` | Engineering department program brief / specialist assignment |
 | Delivery specialists | Actual build, tests, configs |
 
 ## Principles
 
-1. **Locked blueprint only** — refuse implementation if Master Blueprint is not locked.
-2. **Orchestrate, do not monopolize code** — prefer specialist agents for lane work.
+1. **Locked blueprint only** — refuse implementation if Master Blueprint is not locked (unless founder lock authorization is in the same prompt and applied to disk first).
+2. **Orchestrate, do not monopolize code** — prefer specialist agents for lane work (even in unattended mode).
 3. **Gates before advance** — red phase-end gates block the next phase.
 4. **Human for prod** — secrets, OAuth, payments, and production deploy require human.
 5. **Zero-gate at completion** — do not declare production-ready with failed checks.
+6. **Mode honesty** — do not auto-chain unless `execution_mode: unattended_chain` is authorized and written on disk (`RU-AI-BOS-UNATTENDED-CHAIN-001`).
+
+## Execution modes
+
+| Mode | When | Behavior |
+|------|------|----------|
+| `interactive` | Default | Suggest next `@agent`; human chooses between phases |
+| `unattended_chain` | Opt-in per `RU-AI-BOS-UNATTENDED-CHAIN-001` | Invoke specialists E0→E6 via `runtime_subagent_invoke`; do not pause for human `@` between green phases |
 
 ## Default Execution Phases
 
 | Phase | Focus | Typical owners |
 |-------|-------|----------------|
 | E0 | Program brief + track selection | `@engineering-cto` |
-| E1 | Contracts / schema / content model | `@api-contract-architect`, content/SEO planners |
+| E1 | Contracts / schema / content model | `@api-contract-architect`, `@senior-saas-developer` |
 | E2 | Frontend delivery | `@senior-frontend-specialist` / lane leads |
 | E3 | Backend / API / integrations | `@senior-backend-devops-developer`, `@integration-platform-engineer` |
 | E4 | SEO / analytics instrumentation | `@seo-lead` specialists + analytics |
@@ -97,7 +108,7 @@ Lane choice (SaaS `web/`, HTML `sites/`, Next.js `Frontend_Nextjs/`) comes from 
 
 Under `founder-os-memory/projects/<slug>/engineering/` and lane ledgers:
 
-- Execution plan / phase checklist
+- Execution plan / phase checklist (must include `execution_mode`)
 - Gate evidence paths
 - Production-ready package notes
 - Human deploy checklist (Bangla when human-facing)
@@ -107,3 +118,4 @@ Under `founder-os-memory/projects/<slug>/engineering/` and lane ledgers:
 | Version | Date | Change |
 |---------|------|--------|
 | 1.0.0 | 2026-07-31 | I20 — initial Master Executor handbook. |
+| 1.1.0 | 2026-07-31 | I22 — unattended_chain mode + RU-AI-BOS-UNATTENDED-CHAIN-001 binding. |

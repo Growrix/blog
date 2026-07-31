@@ -32,6 +32,14 @@
 | I19 | AI Content Affiliate Planning Extensions | completed | `AI-BOS/.cursor/audits/2026-07-31-i19-ai-content-affiliate-planning-extensions.md` |
 | I20 | Master Planner + Master Executor | completed | `AI-BOS/.cursor/audits/2026-07-31-i20-master-planner-executor.md` |
 | I21 | Master Planner Decision Gate Repair | completed | `AI-BOS/.cursor/audits/2026-07-31-i21-master-planner-decision-gate-repair.md` |
+| I22 | Unattended Chain Execution | completed | `AI-BOS/.cursor/audits/2026-07-31-i22-unattended-chain-execution.md` |
+
+### I22 task list
+
+- [x] **I22.1** Author `RU-AI-BOS-UNATTENDED-CHAIN-001` + bump `RU-AI-BOS-HANDOFF-001` v1.2.0 + soft-amend `AR-AI-BOS-009` — completed 2026-07-31
+- [x] **I22.2** Update Master Executor HB/WF + vault/host `@master-executor` skill for `unattended_chain` — completed
+- [x] **I22.3** Align `@senior-saas-developer` child-of-unattended + rule 81 (vault + host) — completed
+- [x] **I22.4** Registries, `agents_cursor.md`, audit — completed. Knowledge-registry **138** unique KOs; agents **90**; `AG-DLV-MASTER-EXECUTOR-001` v1.1.0
 
 ### I18 task list
 
